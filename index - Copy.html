@@ -1,0 +1,102 @@
+<DOCTYPE html>
+<html lang="fr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Structure du site – Tous les fichiers HTML</title>
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="shortcut icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  #togglePlay {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background: radial-gradient(circle, #ffffff 20%, #e0e0e0 90%);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+    cursor: pointer;
+    font-size: 28px;
+    transition: transform 0.15s ease-in-out;
+  }
+</style><style>
+body{font-family:"Book Antiqua","Georgia",serif;background:radial-gradient(circle at top left,#faf6ef,#e9decf);color:#2c1e0f;margin:0;padding:40px;animation:fadeIn 2s ease-in;}
+h1{text-align:center;color:#4b3621;font-size:2em;text-shadow:1px 1px 3px rgba(0,0,0,0.3);animation:float 5s ease-in-out infinite;}
+ul{list-style:none;margin:2em auto;padding-left:0;max-width:900px;}
+li{margin:.5em 0;background:linear-gradient(90deg,#fffdf8,#f7e9cf);padding:.6em 1em;border-radius:12px;box-shadow:0 2px 5px rgba(0,0,0,0.1);transition:all .4s ease;display:flex;align-items:center;}
+li:hover{transform:translateX(10px) scale(1.03);background:linear-gradient(90deg,#ffeec0,#fff6d6);box-shadow:0 4px 12px rgba(0,0,0,0.2);}
+li::before{content:"🌐";margin-right:.8em;font-size:1.3em;animation:glow 3s infinite;}
+a{text-decoration:none;color:#3b2b14;font-weight:bold;flex:1;transition:color .3s ease;}
+a:hover{color:#7b4f16;text-shadow:0 0 5px rgba(255,215,0,0.6);}
+footer{text-align:center;margin-top:3em;color:#555;font-size:.9em;animation:fadeIn 3s ease-in;}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes float{0%%{transform:translateY(0);}50%%{transform:translateY(-10px);}100%%{transform:translateY(0);}}
+@keyframes glow{0%%{filter:drop-shadow(0 0 0px rgba(255,215,0,0));}50%%{filter:drop-shadow(0 0 6px rgba(255,215,0,0.9));}100%%{filter:drop-shadow(0 0 0px rgba(255,215,0,0));}}
+.auto-style1 {
+	text-align: center;
+}
+</style>
+
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+
+
+
+
+
+<audio id="bgm" src="Piano_les_toiles_de_pascal.mp3" loop></audio>
+
+
+<button id="togglePlay">&#9654;</button>
+
+<script>
+  const audio = document.getElementById('bgm');
+  const btn   = document.getElementById('togglePlay');
+
+  btn.addEventListener('click', () => {
+    if (audio.paused) {
+      audio.play();
+      btn.innerHTML = '&#10074;&#10074;'; // &#10074;&#10074;
+    } else {
+      audio.pause();
+      btn.innerHTML = '&#9654;'; // &#9654;
+    }
+  });
+</script>
+
+
+<h1>&nbsp;</h1>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<ul>
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\010_Piano_les_toiles_de_pascal.html" target="_blank">
+010 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\020_Piano_les_toiles_de_pascal.html" target="_blank">
+020 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\030_Piano_les_toiles_de_pascal.html" target="_blank">
+030 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\040_Piano_les_toiles_de_pascal.html" target="_blank">
+040 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\050_Piano_les_toiles_de_pascal.html" target="_blank">
+050 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\060_Piano_les_toiles_de_pascal.html" target="_blank">
+060 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\070_Piano_les_toiles_de_pascal.html" target="_blank">
+070 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\080_Piano_les_toiles_de_pascal.html" target="_blank">
+080 Piano les toiles de pascal</a></li> 
+<li class="auto-style1"><a href="Piano_Les_Toiles_De_Pascal_Mp3\090_Piano_les_toiles_de_pascal.html" target="_blank">
+090 Piano les toiles de pascal</a></li> 
+</ul>
+<footer>Créé avec soin par <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html"><b>Pascal</b></a></footer>
+</body>
+</html>
